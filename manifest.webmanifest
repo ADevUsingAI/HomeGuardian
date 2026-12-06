@@ -1,0 +1,1 @@
+{"id":"./","name":"Home Guardian","short_name":"Guardian","description":"家族向けP2Pスマートホーム見守り","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#090a0d","theme_color":"#090a0d","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
